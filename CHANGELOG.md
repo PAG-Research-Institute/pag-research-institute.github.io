@@ -4,6 +4,19 @@ This changelog records the evolution of the PAG Alliance static website, tracing
 
 ---
 
+## [1.3.0] - 2026-12-07
+### Added
+- **News & Member Spotlight Section (`#news`)**: Added a new bilingual News & Updates section to [index.html](index.html) (`Berita & Sorotan` / `News & Updates`), including a navigation link (`nav_news`), responsive spotlight and card grid styling (`.news-section`, `.news-spotlight`, `.news-secondary-grid`), structured `NEWS_ITEMS` data, and dynamic `renderNews()` rendering synced with `applyLang()`.
+- **News Spotlight Detail Modal (`#news-modal`)**: Implemented an interactive bilingual detail modal (`openNewsModal`, `closeNewsModal`, `renderNewsModalContent`, and `Escape` key dismissal) showing the researcher's portrait, congratulatory note, research track highlights, and a captioned field photograph.
+- **Inaugural LPDP Awardee Spotlight & Media Assets**: Published the `lpdp-2026-ramadhani` spotlight congratulating Muhammad Ramadhani, S.P. (Universitas Syiah Kuala Agribusiness alumnus) on earning the LPDP Batch 2 (2026) Master's Scholarship at IPB University, along with two new image assets:
+  - `assets/img/news-lpdp-ramadhani-field.jpg`
+  - `assets/img/news-lpdp-ramadhani-portrait.jpg`
+
+### Fixed
+- **Indonesia Research Map Basemap Tiles**: Replaced the CARTO `light_all` Leaflet tile layer in `initMap()` in [index.html](index.html) — which began returning `"API KEY REQUIRED"` placeholder tiles — with Esri's keyless `Canvas/World_Light_Gray_Base` and `Canvas/World_Light_Gray_Reference` tile layers (`maxNativeZoom: 16`, `maxZoom: 19`).
+
+---
+
 ## [1.2.0] - 2026-07-29
 ### Added
 - **Dedicated Contact Page**: Created [contact.html](contact.html) to act as a standalone, lightweight contact flow for researcher and partner inquiries.
